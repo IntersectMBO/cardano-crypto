@@ -48,7 +48,7 @@ library
                      , array
                      , basement >= 0.0.16
                      , bytestring >= 0.11
-                     , crypton ^>= 1.1
+                     , crypton >= 1.1 && < 2.4
                      , deepseq
                      , foundation
                      , integer-gmp
